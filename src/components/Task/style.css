@@ -1,0 +1,10 @@
+.task {
+    display: flex;
+    flex-direction: row;
+}
+
+.remove-todo {
+    margin-left: 6px;
+    margin-right: 6px;
+    color: red;
+}
